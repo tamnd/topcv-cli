@@ -1,0 +1,10 @@
+title       = "topcv"
+baseURL     = "https://topcv-cli.tamnd.com/"
+description = "A command line for topcv."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/topcv-cli"
